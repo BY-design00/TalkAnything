@@ -27,7 +27,11 @@ header {
 .navlinks li {
     padding: 0px 10px;
 }
-.navlinks li:hover {
+.navlinks li a {
+    color: white;
+    text-decoration: none;
+}
+.navlinks li a:hover {
     color: Yellow;
     transition: 0.5s;
     cursor: pointer;
@@ -46,7 +50,7 @@ header {
     display: block;
     margin: 0 auto;
 }
-.WelParagraph {
+.Paragraph {
     text-align: justify;
     font-size: 150%;
     padding: 10px;
@@ -54,12 +58,84 @@ header {
 footer{
     background-color: green;
     color: white;
+    text-align: center;
+}
+footer p{
+    padding: 10px;
+}
+.About {
+    color: green;
+    text-align: center;
+}
+.Container {
+    background-color: green;
+}
+.subhead {
+    text-align: center;
+    color: white;
+    padding: 15px;
+}
+.Activities {
+    font-size: 150%;
+    color: green;
+    padding: 0px 35px;
+}
+.Programs {
+    color: rgb(31, 1, 80);
+}
+.Narattion {
+    color: Black;
+    padding: 0px;
+}
+.Paragraph2 {
+    text-align: justify;
+    font-size: 150%;
+    padding: 0px;
+    margin: 0px;
+}
+.Form_1 {
+    color: green;
+    font-size: 150%;
+    width: 60%;
+    margin: 50px auto;
+    padding: 30px 50px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1)
+}
+.Form_1 label {
+    margin-bottom: 6px;
+}
+.Form_1 input {
+    width: 90%;
+    border-color: gray;
+    padding: 10px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    font-size: 70%;
+}
+.Form_1 input:focus {
+    border-color: green;
+}
+
+.Form_1 button {
+    background-color: green;
+    color: white;
+    font-size: 80%;
+    border: none;
+    text-align: center;
+    padding: 10px;
+    border-radius: 30px;
+    display: block;
+    margin: 0 auto;
 }
 @media (max-width: 600px) {
     .WelcomePic {
         width: 100%;
         height:auto;
         padding: 10px;
+        display: block;
+        margin: 0 auto;
     }
     .Welcome {
         padding: 5px;
@@ -72,5 +148,8 @@ footer{
         display: flex;
         flex-direction: column;
         align-items: center;
+    }
+    .Activities {
+        padding: 15%;
     }
 }
