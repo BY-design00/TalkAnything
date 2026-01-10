@@ -129,6 +129,23 @@ footer p{
     display: block;
     margin: 0 auto;
 }
+.join {
+    background-color: green;
+    color: white;
+    text-align: center;
+    font-size: 150%;
+    width: 60%;
+    border-radius: 50px;
+    border-style: none;
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+}
+.join a {
+    color: white;
+    font: bold;
+    text-decoration: none;
+}
 @media (max-width: 600px) {
     .WelcomePic {
         width: 100%;
@@ -151,5 +168,8 @@ footer p{
     }
     .Activities {
         padding: 15%;
+    }
+    .join {
+        width: 80%;
     }
 }
