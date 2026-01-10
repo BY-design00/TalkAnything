@@ -52,7 +52,7 @@ header {
 }
 .Paragraph {
     text-align: justify;
-    font-size: 150%;
+    font-size: 100%;
     padding: 10px;
 }
 footer{
@@ -76,7 +76,7 @@ footer p{
     padding: 15px;
 }
 .Activities {
-    font-size: 150%;
+    font-size: 100%;
     color: green;
     padding: 0px 35px;
 }
@@ -89,13 +89,13 @@ footer p{
 }
 .Paragraph2 {
     text-align: justify;
-    font-size: 150%;
+    font-size: 100%;
     padding: 0px;
     margin: 0px;
 }
 .Form_1 {
     color: green;
-    font-size: 150%;
+    font-size: 100%;
     width: 60%;
     margin: 50px auto;
     padding: 30px 50px;
@@ -133,7 +133,7 @@ footer p{
     background-color: green;
     color: white;
     text-align: center;
-    font-size: 150%;
+    font-size: 100%;
     width: 60%;
     border-radius: 50px;
     border-style: none;
